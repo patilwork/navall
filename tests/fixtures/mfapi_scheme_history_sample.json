@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "fund_house": "Aditya Birla Sun Life Mutual Fund",
+    "scheme_type": "Open Ended Schemes",
+    "scheme_category": "Debt Scheme - Banking and PSU Fund",
+    "scheme_code": 119551,
+    "scheme_name": "Aditya Birla Sun Life Banking & PSU Debt Fund  - Direct Plan-Growth"
+  },
+  "data": [
+    {"date": "27-03-2026", "nav": "342.4358"},
+    {"date": "26-03-2026", "nav": "341.9876"},
+    {"date": "25-03-2026", "nav": "341.5432"},
+    {"date": "15-12-2006", "nav": "300.1234"}
+  ],
+  "status": "SUCCESS"
+}

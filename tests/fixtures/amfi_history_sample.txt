@@ -1,0 +1,7 @@
+Scheme Code;Scheme Name;ISIN Div Payout/ISIN Growth;ISIN Div Reinvestment;Net Asset Value;Repurchase Price;Sale Price;Date
+
+Open Ended Schemes ( Income )
+
+Aditya Birla Sun Life Mutual Fund
+119551;Aditya Birla Sun Life Banking & PSU Debt Fund  - Direct Plan-Growth;INF209KA12Z1;INF209KA13Z9;300.1234;300.1234;300.1234;15-Dec-2006
+119552;Aditya Birla Sun Life Banking & PSU Debt Fund  - Regular Plan-Growth;INF209KB11Z2;INF209KB12Z0;280.5678;280.5678;280.5678;15-Dec-2006

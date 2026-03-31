@@ -1,0 +1,14 @@
+Scheme Code;ISIN Div Payout/ ISIN Growth;ISIN Div Reinvestment;Scheme Name;Net Asset Value;Date
+Open Ended Schemes(Debt Scheme - Banking and PSU Fund)
+
+Aditya Birla Sun Life Mutual Fund
+119551;INF209KA12Z1;INF209KA13Z9;Aditya Birla Sun Life Banking & PSU Debt Fund  - Direct Plan-Growth;342.4358;27-Mar-2026
+119552;INF209KB11Z2;INF209KB12Z0;Aditya Birla Sun Life Banking & PSU Debt Fund  - Regular Plan-Growth;321.8765;27-Mar-2026
+
+HDFC Mutual Fund
+112090;INF179KA1RZ7;-;HDFC Banking and PSU Debt Fund-Direct Plan-Growth Option;21.3456;27-Mar-2026
+
+Open Ended Schemes(Equity Scheme - Large Cap Fund)
+
+ICICI Prudential Mutual Fund
+120587;INF109KC1LB5;INF109KC1LC3;ICICI Prudential Bluechip Fund - Direct Plan - Growth;105.67;27-Mar-2026

@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Data outputs — tracked by pipeline, not git
+data/raw/
+data/staging/
+data/curated/
+state/
+reports/
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/staging/.gitkeep
+!data/curated/.gitkeep
+!state/.gitkeep
+!reports/.gitkeep
