@@ -1,0 +1,17 @@
+[
+  {
+    "run_id": "bootstrap-c4ee4310",
+    "source": "amfi_snapshot",
+    "request_url": "https://portal.amfiindia.com/spages/NAVAll.txt",
+    "requested_for": "current_snapshot",
+    "http_status": 200,
+    "content_type": "text/plain",
+    "sha256": "d3018de1036fe9bf00adab3374e9e21afcc50223dd3a8b142396b3fc884a8f7a",
+    "saved_path": "/Users/abhishekpatil/Developer/navall/data/raw/amfi/snapshot_20260331T114750.txt",
+    "parse_status": "ok",
+    "row_count": 14349,
+    "error": null,
+    "started_at": "2026-03-31 06:17:50.353732+00:00",
+    "finished_at": "2026-03-31 11:47:50.872358"
+  }
+]

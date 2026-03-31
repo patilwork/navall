@@ -1,0 +1,17 @@
+[
+  {
+    "run_id": "backfill-0963f0fd",
+    "source": "amfi_history",
+    "request_url": "amfi_history/2010-04-13",
+    "requested_for": "2010-04-13",
+    "http_status": 200,
+    "content_type": "text/plain",
+    "sha256": "b1ead2af3ce6d7ffd3769fe5704afe5c6f51bd0ac3e21e2251f0d3b9066c9cbe",
+    "saved_path": "/Users/abhishekpatil/Developer/navall/data/raw/amfi/history/2010-04-13_20260331T154944.txt",
+    "parse_status": "ok",
+    "row_count": 3381,
+    "error": null,
+    "started_at": "2026-03-31 10:19:43.771217+00:00",
+    "finished_at": "2026-03-31 15:49:45.407843"
+  }
+]

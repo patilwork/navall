@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-03-31T11:47:51.432541",
+  "total_gaps": 8,
+  "gaps": [
+    {
+      "gap_id": "gap-pre2006-839bdb94",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-31T06:17:51.431318Z"
+    },
+    {
+      "gap_id": "gap-pre2006-4863d965",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-31T05:41:01.271871Z"
+    },
+    {
+      "gap_id": "gap-pre2006-70bdbf52",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-31T05:40:53.706493Z"
+    },
+    {
+      "gap_id": "gap-pre2006-84608b39",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-31T05:40:35.562833Z"
+    },
+    {
+      "gap_id": "gap-pre2006-9524c885",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-27T11:09:35.293669Z"
+    },
+    {
+      "gap_id": "gap-pre2006-6de8d669",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-27T11:08:12.808128Z"
+    },
+    {
+      "gap_id": "gap-pre2006-ed40a69c",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-27T11:07:03.835187Z"
+    },
+    {
+      "gap_id": "gap-pre2006-f7e6b282",
+      "scheme_code": null,
+      "start_date": "1993-01-01",
+      "end_date": "2006-12-14",
+      "reason": "AMFI history endpoint returns HTML before 2006-12-15",
+      "source_attempted": "amfi_history",
+      "evidence_path": null,
+      "status": "open",
+      "detected_at": "2026-03-27T11:06:38.086752Z"
+    }
+  ]
+}
