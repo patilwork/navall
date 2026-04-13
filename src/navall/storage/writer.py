@@ -98,7 +98,30 @@ def write_nav_history_parquet(
         part_dir = base / f"year={year}" / f"month={month:02d}"
         part_dir.mkdir(parents=True, exist_ok=True)
         dest = part_dir / "data.parquet"
-        table = _nav_facts_to_table(partition_facts)
+
+        # Merge with existing partition data to avoid overwriting on chunk boundaries
+        new_by_key: dict[tuple[int, str], NAVFact] = {}
+        for f in partition_facts:
+            new_by_key[(f.scheme_code, f.nav_date.isoformat())] = f
+
+        if dest.exists():
+            existing_table = pq.read_table(dest)
+            for row in existing_table.to_pylist():
+                key = (int(row["scheme_code"]), str(row["nav_date"]))
+                if key not in new_by_key:
+                    new_by_key[key] = NAVFact(
+                        scheme_code=int(row["scheme_code"]),
+                        nav_date=row["nav_date"],
+                        nav=str(row["nav"]),
+                        repurchase_price=row.get("repurchase_price"),
+                        sale_price=row.get("sale_price"),
+                        source=str(row["source"]),
+                        raw_file=str(row["raw_file"]),
+                        ingested_at=row.get("ingested_at"),
+                        row_hash=str(row["row_hash"]),
+                    )
+
+        table = _nav_facts_to_table(list(new_by_key.values()))
         pq.write_table(table, dest)
         written.append(dest)
 
